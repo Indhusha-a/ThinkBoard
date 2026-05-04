@@ -54,4 +54,3 @@ app.listen(5001, () => {
   console.log('Server is running on port 5001');
 });
 
-//mongodb+srv://dextroyer4968_db_user:Indu6463_@cluster0.nmtjvnt.mongodb.net/?appName=Cluster0
